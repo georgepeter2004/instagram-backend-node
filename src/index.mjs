@@ -1,5 +1,5 @@
 import express from 'express';
-import routes from './routes/router.mjs';
+import routes from './router/router.mjs';
 import cors from "cors";
 const app = express();
 app.use(cors());
